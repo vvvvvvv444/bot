@@ -1,35 +1,24 @@
 {
   "strategy": "v2",
-  "balance": 987.9164478755852,
-  "positions": {
-    "4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump": {
-      "symbol": "Emmy",
-      "entry": 0.0022752700000000002,
-      "entry_mkt": 0.002209,
-      "cost": 25,
-      "qty": 10987.706953460467,
-      "ts": 1796370380.163939,
-      "last": 0.002209,
-      "last_seen": 1796370380.1639392,
-      "peak": 0.002209,
-      "pair": "C7UaS1vn83vEr3wwXJbJzS72PQxYmjEHLfbs1RVtMWUz",
-      "partial": false,
-      "realized": 0.0
-    }
-  },
+  "balance": 1002.944334675833,
+  "positions": {},
   "history": [
     {
       "symbol": "Memeball",
       "pnl": 12.92,
       "reason": "tempo massimo (+71%)",
       "ts": 1795860637
+    },
+    {
+      "symbol": "Emmy",
+      "pnl": -9.97,
+      "reason": "stop loss -36%",
+      "ts": 1796370622
     }
   ],
   "day": "2026-12-04",
-  "day_pnl": 0.0,
+  "day_pnl": -9.97211319975212,
   "seen": [
-    "6iPjKZCCp2zSTL1pJ2HJ2roDyXQ3Y41Rmk13Esu92AQs",
-    "8qZ9myz5injN8GcY6ymrtzTvLpoaTe5sWwZQkPsmpump",
     "HCcpeYFiYBUYYy3vSsSyCQf5mpAiGWspSsbEQCR3pump",
     "5x3hDQMnrckgk5F3NX7ZqAVX3V4k3LGHRHfVVEGupump",
     "4X6g5kuf2XtMznxD8TxNqThSiLHV1LZYV7K77T6Hpump",
@@ -527,7 +516,9 @@
     "CC5k8jEsW3PmLUPiF8yfahpQQS8ycA4qNZy7smJSpump",
     "4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump",
     "43nNqPpwqbgoiHpsCwg71KneX83Xq4o1Yh4gYFpBpump",
-    "AFiKR5F7ivas9r6U44LrTgqKNVeTzKQw7JaLDQzKpump"
+    "AFiKR5F7ivas9r6U44LrTgqKNVeTzKQw7JaLDQzKpump",
+    "CjjTuMvppjPDWvjPP7AtVgKj5LUtTbbvfBbZmCBYzjew",
+    "5mY22SG46PY6nnawsqM6E4HL2fh1ECKNRqiEFd2Ppump"
   ],
   "archive": {
     "strategy": "v1",
@@ -628,7 +619,7 @@
     ]
   },
   "meta": {
-    "last_run": 1796370380,
+    "last_run": 1796370982,
     "mode": "PAPER",
     "strategy": "v2",
     "start_balance": 1000,
