@@ -9,9 +9,9 @@
       "cost": 25,
       "qty": 94332.85915349465,
       "ts": 1796593555.35394,
-      "last": 0.0002573,
-      "last_seen": 1796593555.3539402,
-      "peak": 0.0002573,
+      "last": 0.0003469,
+      "last_seen": 1796594158.764495,
+      "peak": 0.0003493,
       "pair": "GuQsbRtgjucbFG21wyvHMAC9zTPSdPJsHS96XoLHt2Rt",
       "partial": false,
       "realized": 0.0
@@ -34,7 +34,6 @@
   "day": "2026-12-06",
   "day_pnl": 0.0,
   "seen": [
-    "6e8ytBjL9aDYLthGzcjb3hegdXnSdb8SrKmpfwkVpump",
     "EdAN6VRQKZ5AgBokhSTDwuFB4XtAbNfXGS17cRjzpump",
     "BohtV4nrSYwxe7CNHNRshKk6kEY1Bjcw4kDtXy9F1RFH",
     "AFZ8nS744vgTPtsS37qTCipu9Dh2oGfrTrFZeJmcpump",
@@ -533,7 +532,8 @@
     "Af5DtM4SAeTkvjJRgh21hN7YKMzSdxYkwpQAAw39pump",
     "At62pQuy77dmy7NDatW5DzZdMc5WkcJX7GVezfghpump",
     "E1euZXxmhJU67yQ1TkrDm4X3uSmwXJruqQWEgJZPpump",
-    "7onpTdBZTq6JTe6VnXaEe84xdqfhZphbCDphsYo5orYz"
+    "7onpTdBZTq6JTe6VnXaEe84xdqfhZphbCDphsYo5orYz",
+    "4DpbLrG2pZzU9gyy1o8thNU6W1qmcrZpPjVxBcegpump"
   ],
   "archive": {
     "strategy": "v1",
@@ -634,7 +634,7 @@
     ]
   },
   "meta": {
-    "last_run": 1796593555,
+    "last_run": 1796594159,
     "mode": "PAPER",
     "strategy": "v2",
     "start_balance": 1000,
