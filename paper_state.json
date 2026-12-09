@@ -1,22 +1,7 @@
 {
   "strategy": "v2",
-  "balance": 982.7279966621305,
-  "positions": {
-    "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": {
-      "symbol": "TWO",
-      "entry": 0.0007217209999999999,
-      "entry_mkt": 0.0007007,
-      "cost": 25,
-      "qty": 34639.42437590149,
-      "ts": 1796846582.1154046,
-      "last": 0.0005897,
-      "last_seen": 1796852771.0691707,
-      "peak": 0.0008295,
-      "pair": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
-      "partial": false,
-      "realized": 0.0
-    }
-  },
+  "balance": 1000.1934022690064,
+  "positions": {},
   "history": [
     {
       "symbol": "Memeball",
@@ -47,14 +32,17 @@
       "pnl": 5.22,
       "reason": "trailing stop (+5%)",
       "ts": 1796714243
+    },
+    {
+      "symbol": "TWO",
+      "pnl": -7.53,
+      "reason": "stop loss -26%",
+      "ts": 1796853163
     }
   ],
   "day": "2026-12-09",
-  "day_pnl": 0.0,
+  "day_pnl": -7.534594393124216,
   "seen": [
-    "GNQcmvWi9NwhvpxY7BzUEo59cLGRW8D7nUFKg4pApump",
-    "28WxqKEezfcYLu4yqBGYTTe55hKzWuADg47CAgW2pump",
-    "AirJbT7UvcZxbKSxENPAy9Vt3MX4WnvVAdsy5QcSFNiT",
     "87p7c6M3cjJiGywxkvToZQfDY3wHvpfCcM8XCn6ppump",
     "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
     "3tbkeBbEverNEkZJLsW7bbA7KjA3X6os3zHHPf3bpump",
@@ -551,7 +539,10 @@
     "QWUTMPUxNaxs9Cq4Ut6YCTXjdbwEsVVz6wuFVqR19QW",
     "6dtnnH9vBJvtCmsMk2GUWRT5FGG3NQAGCdPU3AmCpump",
     "6kj2UaVjmyKAiGMg8wjHTMxrweMhz3GfAqTUmANgpump",
-    "HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump"
+    "HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump",
+    "BZN1Kf7Gp6R979zFb3SEqoVqEVxAjLy56DC3UTSHpump",
+    "3a3EctgDaPRKtto7f8J2FpxbJou6hj87UkqAR2NKpump",
+    "3LiHUVv9pf1HTiC3XD4szSBFFxhhXWaHrjfQp53ipump"
   ],
   "archive": {
     "strategy": "v1",
@@ -652,7 +643,7 @@
     ]
   },
   "meta": {
-    "last_run": 1796852771,
+    "last_run": 1796853373,
     "mode": "PAPER",
     "strategy": "v2",
     "start_balance": 1000,
