@@ -49,8 +49,6 @@
   "day": "2026-12-16",
   "day_pnl": 0.0,
   "seen": [
-    "9hcADMaEiyMpZD11CfvR6PZb4zoK1231iwACmHPPpump",
-    "GhGTbUEdgr9jt94wcXnKuZRxYxkA6mTsQptqr9wwpump",
     "3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump",
     "Ge6Zmn8wu6Lx8eNLX5ovCtBxz6F6bLX42cSaeR11zETH",
     "5FbxPPXoXHuqtP99LjzHY8aioVBbxdggyzda5Z1Tobby",
@@ -548,7 +546,9 @@
     "8cMht2kPkhdoeFMuZfkSXFNjU6c5zfqtR2j34wnspump",
     "3VWnq8UhvSsF3LHKtzGcZqSUUV9PGKDoCuwCBFEkYaja",
     "4yeRc3DJuEwtYnuQpzSfXJLM2gwvaET4Jv8gSioypump",
-    "6GynGChct1QSuqYxyXmRrbg17HaVAQv4twDNzHkMiA1h"
+    "6GynGChct1QSuqYxyXmRrbg17HaVAQv4twDNzHkMiA1h",
+    "pyreSUEUVX7nnkGz36w8ZXtUarJqQvhhdcL8ovfUPN7",
+    "H3suh4YhZxUtPTRBmRnJh36c6sLRo2PAKJk4PsNApump"
   ],
   "archive": {
     "strategy": "v1",
@@ -649,7 +649,7 @@
     ]
   },
   "meta": {
-    "last_run": 1797463276,
+    "last_run": 1797463878,
     "mode": "PAPER",
     "strategy": "v2",
     "start_balance": 1000,
