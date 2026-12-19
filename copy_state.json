@@ -1,0 +1,41 @@
+{
+  "strategy": "copy1",
+  "balance": 100,
+  "positions": {},
+  "history": [],
+  "wallets": {
+    "Thokani": {
+      "address": "2QrfK8gf3vBcFfuaCJbFxGk3w1JxwjamGE9aGwdQHFas",
+      "last_sig": "3Cf4mqUpB7qK2sUQaqEG7zi842whKy16STwCFsbRwKuTpJ4i2k4RpWPS1CseBYLyzc1uhbn3Wmk8AqwicSqYmVoX",
+      "seen_tx": 0,
+      "swaps": 0,
+      "copied": 0,
+      "skipped": 0,
+      "errors": 0,
+      "fails": 0,
+      "last_check": 1797692337
+    },
+    "Bishop_eth": {
+      "address": "Bp1DVXsQ1NNb2vMNowPvwiU3bWaw5AepbS9t3cMAeuwX",
+      "last_sig": "3cGE9iYeLKWJwsG38tttA12oqcgkKbXTrJjfTiapbceKqqv1nJ1gipFsrNS6JxrBsYGELG46Fitbdz1PLX2Ygtvs",
+      "seen_tx": 0,
+      "swaps": 0,
+      "copied": 0,
+      "skipped": 0,
+      "errors": 0,
+      "fails": 0,
+      "last_check": 1797692337
+    }
+  },
+  "day": "2026-12-19",
+  "day_pnl": 0.0,
+  "meta": {
+    "last_run": 1797692337,
+    "mode": "PAPER",
+    "budget": 100,
+    "copy_size": 10,
+    "max_positions": 10,
+    "stop_loss": -0.3,
+    "max_daily_loss": 30
+  }
+}
