@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Copy Trading</title>
+<style>
+:root{--bg:#0d1117;--card:#161b22;--line:#30363d;--tx:#e6edf3;--mut:#8b949e;--g:#3fb950;--r:#f85149;--y:#d29922}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.6 -apple-system,system-ui,sans-serif;padding:16px;display:flex;justify-content:center}
+.w{width:100%;max-width:460px}
+h1{font-size:17px;text-align:center;letter-spacing:3px;margin:4px 0 14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:12px}
+.t{color:var(--mut);font-size:12px;letter-spacing:2px;text-align:center;margin-bottom:8px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.row{display:flex;justify-content:space-between;gap:12px;padding:1px 0}
+.row span:first-child{color:var(--mut)}
+.g{color:var(--g)}.r{color:var(--r)}.y{color:var(--y)}
+.wal{margin-bottom:14px}
+.wal b{font-size:16px}
+.mut{color:var(--mut);font-size:12px;word-break:break-all}
+.foot{text-align:center;color:var(--mut);font-size:12px;margin-top:6px}
+small{color:var(--mut)}
+</style>
+</head>
+<body>
+<div class="w">
+  <h1>COPY TRADING</h1>
+  <div class="card" id="status"></div>
+  <div class="card" id="acct"></div>
+  <div class="card" id="wal"></div>
+  <div class="card" id="pos"></div>
+  <div class="card" id="hist"></div>
+  <div class="foot">Simulazione con soldi finti. La pagina si aggiorna ogni minuto.</div>
+</div>
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const sg = n => (n < 0 ? "-" : "+") + "$" + Math.abs(n).toFixed(2);
+const usd = n => "$" + n.toFixed(2);
+const cls = n => n > 0.005 ? "g" : n < -0.005 ? "r" : "";
+const row = (a, b, c = "") => `<div class="row"><span>${a}</span><span class="${c}">${b}</span></div>`;
+const box = (t, body) => `<div class="t">${t}</div>${body}`;
+const ago = ts => { if (!ts) return "mai"; const m = (Date.now() / 1000 - ts) / 60;
+  return m < 60 ? Math.round(m) + " min fa" : m < 1440 ? (m / 60).toFixed(1) + " ore fa" : Math.round(m / 1440) + " giorni fa"; };
+
+function render(s) {
+  const m = s.meta || {};
+  const start = m.budget || 100;
+  const hist = s.history || [];
+  const pos = Object.values(s.positions || {});
+  const openCost = pos.reduce((a, p) => a + p.cost, 0);
+  const openVal = pos.reduce((a, p) => a + p.qty * (p.last || p.entry), 0);
+  const equity = s.balance + openVal;
+  const total = equity - start;
+  const ageMin = m.last_run ? (Date.now() / 1000 - m.last_run) / 60 : null;
+  const alive = ageMin !== null && ageMin < 30;
+
+  $("status").innerHTML = box("STATO",
+    row("Stato", alive ? "ATTIVO ✓" : "FERMO?", alive ? "g" : "r") +
+    row("Modalità", "PAPER (soldi finti)", "y") +
+    row("Ultimo salvataggio", ago(m.last_run)) +
+    row("Importo per copia", usd(m.copy_size || 0)) +
+    row("Stop loss", Math.round((m.stop_loss || 0) * 100) + "%"));
+
+  $("acct").innerHTML = box("CONTO",
+    row("Capitale iniziale", usd(start)) +
+    row("Saldo liquido", usd(s.balance)) +
+    row("Capitale totale", usd(equity), cls(total)) +
+    row("Risultato totale", sg(total) + " (" + (total / start * 100).toFixed(1) + "%)", cls(total)) +
+    row("P/L aperto", sg(openVal - openCost), cls(openVal - openCost)) +
+    row("Oggi", sg(s.day_pnl || 0), cls(s.day_pnl || 0)));
+
+  const wal = Object.entries(s.wallets || {}).map(([name, w]) => {
+    const h = hist.filter(x => x.wallet === name);
+    const pnl = h.reduce((a, x) => a + x.pnl, 0);
+    const wins = h.filter(x => x.pnl > 0).length;
+    const open = pos.filter(p => p.wallet === name).length;
+    const short = w.address ? w.address.slice(0, 6) + "…" + w.address.slice(-4) : "";
+    return `<div class="wal"><b>${esc(name)}</b> <span class="mut">${esc(short)}</span>` +
+      row("Ultimo controllo", ago(w.last_check)) +
+      row("Transazioni lette", w.seen_tx || 0) +
+      row("Scambi rilevati", w.swaps || 0) +
+      row("Copiati / saltati", (w.copied || 0) + " / " + (w.skipped || 0)) +
+      row("Operazioni chiuse", h.length + (h.length ? " (vittorie " + Math.round(wins / h.length * 100) + "%)" : "")) +
+      row("Risultato chiuso", sg(pnl), cls(pnl)) +
+      row("Posizioni aperte", open) +
+      ((w.errors || 0) > 3 ? row("Errori di lettura", w.errors, "r") : "") + `</div>`;
+  });
+  $("wal").innerHTML = box("RISULTATI PER WALLET", wal.join("") || row("Nessun wallet", ""));
+
+  $("pos").innerHTML = box("POSIZIONI APERTE", pos.length
+    ? pos.map(p => { const ch = ((p.last || p.entry_mkt) / p.entry_mkt - 1) * 100;
+        return row(esc(p.symbol) + " <small>" + esc(p.wallet) + "</small>", (ch >= 0 ? "+" : "") + ch.toFixed(1) + "%", cls(ch)); }).join("")
+    : row("Nessuna", ""));
+
+  $("hist").innerHTML = box("ULTIME OPERAZIONI", hist.length
+    ? hist.slice(-10).reverse().map(h => row(esc(h.symbol) + " <small>" + esc(h.wallet) + " · " + esc(h.reason) + "</small>", sg(h.pnl), cls(h.pnl))).join("")
+    : row("Nessuna operazione chiusa", ""));
+}
+
+async function load() {
+  try {
+    const r = await fetch("copy_state.json?t=" + Date.now(), { cache: "no-store" });
+    if (!r.ok) throw new Error(r.status);
+    render(await r.json());
+  } catch (e) {
+    $("status").innerHTML = box("ERRORE", "<div>Dati non disponibili. Il copy bot deve completare almeno un giro.</div>");
+  }
+}
+load();
+setInterval(load, 60000);
+</script>
+</body>
+</html>
