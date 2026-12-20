@@ -13,24 +13,24 @@
       "skipped": 0,
       "errors": 0,
       "fails": 0,
-      "last_check": 1797793625
+      "last_check": 1797794259
     },
     "Bishop_eth": {
       "address": "Bp1DVXsQ1NNb2vMNowPvwiU3bWaw5AepbS9t3cMAeuwX",
-      "last_sig": "2EtC9yrfYTgmhPaNT1vA6ZrpTjEgUPVngBqkiCptSUZgrf4Uc4AtkPQLeav7yP6H6LZFsbpAo6yTd1Pyu18jBpuF",
-      "seen_tx": 48,
+      "last_sig": "2VbdURt2CEK3qnr4TAu3wg1uCyPcpPLafBMSS4kRCJq9cYpDuT4d24kCPoMaUJ4UxFda3BZgAfqGmSfyA8BmT3VU",
+      "seen_tx": 49,
       "swaps": 0,
       "copied": 0,
       "skipped": 0,
       "errors": 0,
       "fails": 0,
-      "last_check": 1797793625
+      "last_check": 1797794260
     }
   },
   "day": "2026-12-20",
   "day_pnl": 0.0,
   "meta": {
-    "last_run": 1797793625,
+    "last_run": 1797794260,
     "mode": "PAPER",
     "budget": 100,
     "copy_size": 10,
