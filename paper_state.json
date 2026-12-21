@@ -55,10 +55,6 @@
   "day": "2026-12-21",
   "day_pnl": 10.328657553224879,
   "seen": [
-    "zK1P2phPeYMzFhbAmeBtGgHXKqLoCWoavgfMKaJ9eEL",
-    "13cQEcTkrPfz4wxxEaeYw49T7iYnGzd4HTSLvoHMbitr",
-    "GJ4Mkm7fiuXLkE7VsgS5fhvrXY3o6JqfviDZmLqrpump",
-    "AFFYuVZmaCe4WoAvNqm7EaDSv4JNs8yYxHZiydH3pump",
     "3Mqu7Dkxcw8ThVKwkPXER4JP9B291ct71FRicCvjpump",
     "38mmcwTekBvqTQFydoYprfsVeq7aAaNd2LXHjQDNETCH",
     "7p5MK13EaMV9y9n6GXEgykZzUzU38pCK6GpobtEnpump",
@@ -554,7 +550,11 @@
     "4RLMtkHrJvRmmZpocfvYnjbJu2FmaByqJNBd6esApump",
     "ENLsstgecri4uu4WqfFnbQ8UPSiCMVabj5QWdP8Xpump",
     "4Pu2eN9Tqx93rs9sMrnKU9nWSkFBuF7aZuG4sYsypump",
-    "7qkDnrEDuKy5pY3Q2AynwLnAsvWjTfEErqz1CNS8pump"
+    "7qkDnrEDuKy5pY3Q2AynwLnAsvWjTfEErqz1CNS8pump",
+    "9MUcJhm2FoiFXXC9KdagwSk8GKTTcSn8bdwLj7b8pump",
+    "EwTENZQTt3DUqBUFPsu6pnbc2nUmLD1EV5tZrfFspump",
+    "9MX6LvQ3QSc7e7k1jNGg7xVzmhjoqTWTVVVndUNjpump",
+    "8f7FvUYefRQnBL8FxZ3rkeUKc7MzxGk9Dx2jyQgPpump"
   ],
   "archive": {
     "strategy": "v1",
@@ -655,7 +655,7 @@
     ]
   },
   "meta": {
-    "last_run": 1797889809,
+    "last_run": 1797890412,
     "mode": "PAPER",
     "strategy": "v2",
     "start_balance": 1000,
