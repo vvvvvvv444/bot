@@ -9,9 +9,9 @@
       "cost": 25,
       "qty": 27058.912664653482,
       "ts": 1797843475.968029,
-      "last": 0.001012,
-      "last_seen": 1797848060.3600948,
-      "peak": 0.001019,
+      "last": 0.001249,
+      "last_seen": 1797848663.264679,
+      "peak": 0.001249,
       "pair": "8NN5gZTdtkvkqJPaUpa6m1qSo561iR1pErkyE9GuxTbV",
       "partial": false,
       "realized": 0.0
@@ -664,7 +664,7 @@
     ]
   },
   "meta": {
-    "last_run": 1797848060,
+    "last_run": 1797848663,
     "mode": "PAPER",
     "strategy": "v2",
     "start_balance": 1000,
