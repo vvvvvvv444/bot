@@ -6,31 +6,31 @@
   "wallets": {
     "Thokani": {
       "address": "2QrfK8gf3vBcFfuaCJbFxGk3w1JxwjamGE9aGwdQHFas",
-      "last_sig": "48rK8SdTJfNnZiffsmBnES9KxmLH5LhBmoSQj5j5GD4Wniv3ZxRW5tNPEYYBKQEfKS4RuvgC5KzBBad5baYxgF9R",
+      "last_sig": "2UT6sWPRgtcSNF4xkxHtLitzsLQqwiPdX4riXTVU322K8JM5ktwmhAiu3EyJw7HpzUgRg55aoQsiBbV8xtjPW8p",
       "seen_tx": 108,
       "swaps": 0,
       "copied": 0,
       "skipped": 0,
       "errors": 0,
-      "fails": 1,
-      "last_check": 1797909170
+      "fails": 0,
+      "last_check": 1797909808
     },
     "Bishop_eth": {
       "address": "Bp1DVXsQ1NNb2vMNowPvwiU3bWaw5AepbS9t3cMAeuwX",
-      "last_sig": "5yF6QTkbwKRKXMuFdsTnFnS2DCWpikoDBd8AZfyAqesbGo9uRUS7NMtdceq3YGSxLaLyAwQyKyVHnrGYpsvWKCSC",
-      "seen_tx": 116,
+      "last_sig": "UZ9qeo2kuqnbFjThfaKxEEueQed32eg5LvNcKzkbaq1YyHa4rQF7dQKp7dXrwCVkh6BGvkZNLnCzg4AWWu4HgW4",
+      "seen_tx": 122,
       "swaps": 0,
       "copied": 0,
       "skipped": 0,
       "errors": 0,
       "fails": 0,
-      "last_check": 1797909170
+      "last_check": 1797909808
     }
   },
   "day": "2026-12-22",
   "day_pnl": 0.0,
   "meta": {
-    "last_run": 1797909170,
+    "last_run": 1797909809,
     "mode": "PAPER",
     "budget": 100,
     "copy_size": 10,
