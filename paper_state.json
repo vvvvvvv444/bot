@@ -1,22 +1,7 @@
 {
   "strategy": "v2",
-  "balance": 961.6050690687521,
-  "positions": {
-    "4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump": {
-      "symbol": "JellyStocks",
-      "entry": 0.000480495,
-      "entry_mkt": 0.0004665,
-      "cost": 25,
-      "qty": 52029.67772817615,
-      "ts": 1798261035.4803545,
-      "last": 0.0004665,
-      "last_seen": 1798261035.4803548,
-      "peak": 0.0004665,
-      "pair": "9jVScMPu81txq2VqVusJh9P375i4SEHpG6C46YJzQ9CM",
-      "partial": false,
-      "realized": 0.0
-    }
-  },
+  "balance": 964.7608823446446,
+  "positions": {},
   "history": [
     {
       "symbol": "Memeball",
@@ -77,13 +62,17 @@
       "pnl": -24.56,
       "reason": "stop loss -98%",
       "ts": 1798174887
+    },
+    {
+      "symbol": "JellyStocks",
+      "pnl": -21.84,
+      "reason": "stop loss -87%",
+      "ts": 1798261428
     }
   ],
   "day": "2026-12-26",
-  "day_pnl": 0.0,
+  "day_pnl": -21.84418672410743,
   "seen": [
-    "7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump",
-    "BAvESwrAXNEYy69L85JwabRCbGdb1EvrgWsccvD7Etch",
     "FqyXQECeRqQA6oSo5YBk24dWUXBycEqDToYqhTzepump",
     "8dmGk7YTQmyL1H6kp7UejQzAQvC6pfKp9efJMuQ6pump",
     "ADhEHRwQSWz39Ni6pVd6op7BfoXdB8WczVskj68Fpump",
@@ -581,7 +570,9 @@
     "2EzC2xfEaXzLJqSz24HNbn3ZZk6pvuV65XRNeWVbpump",
     "B47DbJqBipHYEVUfhTiRaa8huYAaAHbnYWEvcpLLpump",
     "HfvKLuzB1CwxMufAYFNGj1amKucmgsXT42ChoQaZpump",
-    "GgTKAkYMRC82BzwAHYeN5mB2mHyfDxD3wYjAz3kRpump"
+    "GgTKAkYMRC82BzwAHYeN5mB2mHyfDxD3wYjAz3kRpump",
+    "CdTFLYrnMkt9Mh5p97EHC6DXq12FzA15ZgN5TFqNpump",
+    "CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump"
   ],
   "archive": {
     "strategy": "v1",
@@ -682,7 +673,7 @@
     ]
   },
   "meta": {
-    "last_run": 1798261035,
+    "last_run": 1798261638,
     "mode": "PAPER",
     "strategy": "v2",
     "start_balance": 1000,
