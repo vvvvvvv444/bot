@@ -1,20 +1,20 @@
 {
   "strategy": "v2",
-  "balance": 939.7608823446446,
+  "balance": 957.9033050720996,
   "positions": {
     "Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump": {
       "symbol": "CLAVICULAR",
       "entry": 0.000848102,
       "entry_mkt": 0.0008234,
-      "cost": 25,
-      "qty": 29477.586422387874,
+      "cost": 12.5,
+      "qty": 14738.793211193937,
       "ts": 1798424218.131728,
-      "last": 0.0008625,
-      "last_seen": 1798426631.364063,
-      "peak": 0.000899,
+      "last": 0.00117,
+      "last_seen": 1798427234.5970948,
+      "peak": 0.001269,
       "pair": "GVRV7BLRTsn57sLdk2H223dPkpz3r4BeCSpwG4vnYUm",
-      "partial": false,
-      "realized": 0.0
+      "partial": true,
+      "realized": 5.642422727454953
     }
   },
   "history": [
@@ -86,7 +86,7 @@
     }
   ],
   "day": "2026-12-28",
-  "day_pnl": 0.0,
+  "day_pnl": 5.642422727454953,
   "seen": [
     "BRz468AQqLgmK8q6XcgUWG9cfh8xTb3zfS6DcyRspump",
     "BLMfps2SwWWrzoDTAJKWUuuqWrmEY5pY1K5XzGppump",
@@ -688,7 +688,7 @@
     ]
   },
   "meta": {
-    "last_run": 1798426631,
+    "last_run": 1798427234,
     "mode": "PAPER",
     "strategy": "v2",
     "start_balance": 1000,
