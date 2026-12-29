@@ -6,14 +6,14 @@
   "wallets": {
     "Thokani": {
       "address": "2QrfK8gf3vBcFfuaCJbFxGk3w1JxwjamGE9aGwdQHFas",
-      "last_sig": "81eyDUa1GxmSXABogWg9A5JnPwbWP7aBpwrZ7fvCkqcG2Y3YebbsFTrAUevRaNnuXCo6nhf9eNgZmHJpUrHvsNK",
+      "last_sig": "4wKaKS26eX5mdhNNy16XuBi1ygFhEFH9EGyvqShYiF8GM1cJxWYLLBo2zphJk6SGPLCiT3GwXprnBDbGtU1F43AS",
       "seen_tx": 515,
       "swaps": 0,
       "copied": 0,
       "skipped": 0,
       "errors": 9,
       "fails": 0,
-      "last_check": 1798512463
+      "last_check": 1798513099
     },
     "Bishop_eth": {
       "address": "Bp1DVXsQ1NNb2vMNowPvwiU3bWaw5AepbS9t3cMAeuwX",
@@ -24,13 +24,13 @@
       "skipped": 0,
       "errors": 37,
       "fails": 0,
-      "last_check": 1798512464
+      "last_check": 1798513099
     }
   },
   "day": "2026-12-29",
   "day_pnl": 0.0,
   "meta": {
-    "last_run": 1798512464,
+    "last_run": 1798513099,
     "mode": "PAPER",
     "budget": 100,
     "copy_size": 10,
