@@ -13,7 +13,7 @@
       "skipped": 0,
       "errors": 10,
       "fails": 0,
-      "last_check": 1798678131
+      "last_check": 1798678766
     },
     "Bishop_eth": {
       "address": "Bp1DVXsQ1NNb2vMNowPvwiU3bWaw5AepbS9t3cMAeuwX",
@@ -24,13 +24,13 @@
       "skipped": 0,
       "errors": 37,
       "fails": 0,
-      "last_check": 1798678131
+      "last_check": 1798678766
     }
   },
   "day": "2026-12-31",
   "day_pnl": 0.0,
   "meta": {
-    "last_run": 1798678131,
+    "last_run": 1798678766,
     "mode": "PAPER",
     "budget": 100,
     "copy_size": 10,
